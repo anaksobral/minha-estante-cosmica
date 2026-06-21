@@ -1,0 +1,68 @@
+[
+  {
+    "titulo": "Eu, Robô",
+    "nota": 5,
+    "capa": "https://m.media-amazon.com/images/I/61ooZHl+CTL._SY425_.jpg",
+    "resumo": "Uma coleção de contos que estabeleceu as leis da robótica.",
+    "videoSem": "dQw4w9WgXcQ",
+    "videoCom": "dQw4w9WgXcQ"
+  },
+
+  {
+    "titulo": "Interestelar",
+    "nota": 5,
+    "capa": "https://m.media-amazon.com/images/I/81vjrDe6fPL.jpg",
+    "resumo": "O livro do filme.",
+    "videoSem": "dQw4w9WgXcQ",
+    "videoCom": "dQw4w9WgXcQ"
+  },
+  {
+    "titulo": "Eu, Robô",
+    "nota": 5,
+    "capa": "https://m.media-amazon.com/images/I/81vjrDe6fPL.jpg",
+    "resumo": "Uma coleção de contos que estabeleceu as leis da robótica.",
+    "videoSem": "dQw4w9WgXcQ",
+    "videoCom": "dQw4w9WgXcQ"
+  },
+  {
+    "titulo": "Eu, Robô",
+    "nota": 5,
+    "capa": "https://m.media-amazon.com/images/I/81vjrDe6fPL.jpg",
+    "resumo": "Uma coleção de contos que estabeleceu as leis da robótica. Mimimimimimimimim mimimimimimi mimimimimimimimimi mimimimimimimim",
+    "videoSem": "dQw4w9WgXcQ",
+    "videoCom": "dQw4w9WgXcQ"
+  },
+  
+  {
+    "titulo": "Título fictício (substitua - 4 estrelas)",
+    "nota": 4,
+    "capa": "https://via.placeholder.com/220x300?text=Capa+4+Estrelas",
+    "resumo": "Escreva aqui um resumo rápido do livro.",
+    "videoSem": "dQw4w9WgXcQ",
+    "videoCom": "dQw4w9WgXcQ"
+  },
+  {
+    "titulo": "Verity",
+    "nota": 3,
+    "capa": "https://m.media-amazon.com/images/I/91SDZ2eUj+L._SY425_.jpg",
+    "resumo": "Verity é um fenômeno de vendas que divide opiniões, sendo reconhecido tanto pelo ritmo acelerado quanto por seu conteúdo controverso. A trama apresenta Lowen Ashleigh, uma escritora que, ao assumir a continuidade da obra de uma autora de sucesso após um grave acidente, mergulha em segredos obscuros e em uma narrativa onde a linha entre a verdade e a manipulação se torna tênue. É uma leitura voltada para quem aprecia thrillers psicológicos que apostam em uma atmosfera de tensão constante e reviravoltas, embora possa gerar debates sobre a condução de seus temas mais pesados.",
+    "videoSem": "dQw4w9WgXcQ",
+    "videoCom": "dQw4w9WgXcQ"
+  },
+  {
+    "titulo": "Título fictício (substitua - 2 estrelas)",
+    "nota": 2,
+    "capa": "https://via.placeholder.com/220x300?text=Capa+2+Estrelas",
+    "resumo": "Escreva aqui um resumo rápido do livro.",
+    "videoSem": "dQw4w9WgXcQ",
+    "videoCom": "dQw4w9WgXcQ"
+  },
+  {
+    "titulo": "E Não Sobrou Nenhum",
+    "nota": 1,
+    "capa": "https://m.media-amazon.com/images/I/81nC4x9P4hL.jpg",
+    "resumo": "O maior mistério de Agatha Christie, mas que eu não gostei.",
+    "videoSem": "dQw4w9WgXcQ",
+    "videoCom": "dQw4w9WgXcQ"
+  }
+]

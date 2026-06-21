@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Estante Cósmica</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container main-container py-5">
+        
+        <header class="text-center mb-5">
+            <div class="header-emblem-glass mb-3">
+                <span>
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path d="M2 21c4-2 7-5 9-9" stroke="var(--cor-rosa-principal)" stroke-width="1.6" stroke-linecap="round" opacity="0.55"/>
+                        <path d="M5.5 22c3-1.6 5.5-4.2 7.3-7.6" stroke="var(--cor-rosa-principal)" stroke-width="1.2" stroke-linecap="round" opacity="0.35"/>
+                        <path d="M16 2L17.41 6.06L21.71 6.15L18.28 8.74L19.53 12.85L16 10.4L12.47 12.85L13.72 8.74L10.29 6.15L14.59 6.06Z" stroke="var(--cor-rosa-principal)" stroke-width="1.5" stroke-linejoin="round"/>
+                    </svg>
+                    MINHA ESTANTE CÓSMICA
+                </span>
+            </div>
+            
+            <h1 class="display-3 header-title">
+                Leituras que <span class="highlight-pink">flutuam</span> entre estrelas
+            </h1>
+            
+            <p class="lead header-subtitle mt-4 text-secondary mx-auto" style="max-width: 700px;">
+                Um cantinho íntimo onde cada livro vira lembrança. <br>      
+                Passeie pela estante, leia minhas impressões e descubra sua próxima leitura.
+            </p>
+            
+            <div class="mt-5 d-flex gap-3 justify-content-center">
+                <a href="#biblioteca-container" class="btn btn-explorar">Explorar estante</a>
+                <a href="#sobre" class="btn btn-sobre">Sobre mim</a>
+            </div>
+        </header>
+
+        <div class="cosmic-section-wrapper">
+            <div id="biblioteca-container" class="mt-5 pt-5">
+                <div class="text-secondary small tracking-wider text-uppercase mb-3">RECOMENDAÇÕES</div>
+                <h2> Ranking das Leituras </h2>
+            </div>
+        </div>
+
+        <div class="sobre-section-wrapper" id="sobre">
+            <div class="row align-items-center g-5 py-4">
+                <div class="col-12 col-md-4 text-center">
+                    <div class="sobre-foto-wrapper mx-auto">
+                        <video class="sobre-foto" autoplay loop muted playsinline>
+                            <source src="minha-foto.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-8">
+                    <div class="text-secondary small tracking-wider text-uppercase mb-2">SOBRE MIM</div>
+                    <h2 class="mb-3">Oi, eu sou <span class="highlight-pink">Seu Nome</span>
+                        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="vertical-align: -6px;">
+                            <rect x="8" y="12" width="7" height="9" rx="3.2" stroke="var(--cor-rosa-principal)" stroke-width="1.4"/>
+                            <path d="M9 12L8 5" stroke="var(--cor-rosa-principal)" stroke-width="1.4" stroke-linecap="round"/>
+                            <path d="M10.5 12L10 3.3" stroke="var(--cor-rosa-principal)" stroke-width="1.4" stroke-linecap="round"/>
+                            <path d="M12 12L12.2 3" stroke="var(--cor-rosa-principal)" stroke-width="1.4" stroke-linecap="round"/>
+                            <path d="M13.7 12L14.5 4.5" stroke="var(--cor-rosa-principal)" stroke-width="1.4" stroke-linecap="round"/>
+                            <path d="M8 15Q5 14 5.5 11" stroke="var(--cor-rosa-principal)" stroke-width="1.4" stroke-linecap="round"/>
+                            <path d="M17 6Q19 5 20 7" stroke="var(--cor-rosa-principal)" stroke-width="1.2" stroke-linecap="round" opacity="0.6"/>
+                            <path d="M18.5 10Q21 9.3 22 11" stroke="var(--cor-rosa-principal)" stroke-width="1.2" stroke-linecap="round" opacity="0.4"/>
+                        </svg>
+                    </h2>
+
+                    <p class="text-secondary mb-4">
+                        Escreva aqui um parágrafo curto e pessoal: quem você é, desde quando ama ler,
+                        e o que te fez criar essa estante cósmica. Vale escrever como se estivesse
+                        contando pra um amigo, sem formalidade.
+                    </p>
+
+                    <div class="sobre-stats d-flex flex-wrap gap-4 mb-4">
+                        <div class="sobre-stat">
+                            <span class="sobre-stat-numero">00</span>
+                            <span class="sobre-stat-label">livros lidos</span>
+                        </div>
+                        <div class="sobre-stat">
+                            <span class="sobre-stat-numero">Sci-fi</span>
+                            <span class="sobre-stat-label">gênero favorito</span>
+                        </div>
+                        <div class="sobre-stat">
+                            <span class="sobre-stat-numero">Nome do livro</span>
+                            <span class="sobre-stat-label">leitura do ano</span>
+                        </div>
+                    </div>
+
+                    <div class="sobre-social d-flex gap-3">
+                        <a href="#" class="sobre-social-link" aria-label="Instagram">📷</a>
+                        <a href="#" class="sobre-social-link" aria-label="Goodreads">📖</a>
+                        <a href="mailto:seuemail@exemplo.com" class="sobre-social-link" aria-label="E-mail">✉️</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
